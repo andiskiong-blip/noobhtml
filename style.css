@@ -18,3 +18,13 @@ a:link,a:visited{text-decoration: none;color: #4a3a30;font-size: 16px;}
 .pet p{font-size:14px;line-height:1.9;text-indent:2em}
 .pet .tag{display:inline-block;background:#fbe4d0;color:#b35a1f;
         border-radius:12px;font-size:12px;padding:3px 12px;margin-top:10px}
+
+table{width:100%;border-collapse:collapse;margin:34px 0 40px;background:#fff}
+caption{font-size:20px;color:#c96a28;letter-spacing:3px;padding-bottom:14px;font-weight:bold}
+th,td{border:1px solid #ecc9a8;padding:12px 10px;text-align:center;font-size:14px}
+th{background:#e8853f;color:#fff}
+tbody tr:nth-child(even){background:#fdf1e6}
+tbody tr:hover{background:#fbe4d0}
+
+.footer{background:#4a3226;color:#d9bfa8;text-align:center;padding:22px 0;font-size:13px;
+        line-height:1.9}
